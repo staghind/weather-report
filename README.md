@@ -1,2 +1,2 @@
 # weather-report
-upcoming project im working on
+python file that gives you weather information based on your city.
